@@ -73,6 +73,12 @@ is given to indicate that the process is finished.
 
 
 
+[WORKING PRINCIPLE](https://www.youtube.com/watch?v=JdXzMI1PXcs)
+
+
+
+
+
 
 
 
