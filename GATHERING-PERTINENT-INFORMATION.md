@@ -55,3 +55,29 @@ Out of these five languages, ladder diagram is the most widely used language and
 [WORKING MODEL OF BOTTLE CAPPING MACHINE]
 
 ([https://www.youtube.com/watch?v=JAFXzMeU35I])
+
+**WORKING PRINCIPLE OF THE PROJECT**
+
+Firstly, the bottle is being kept on the conveyer belt and the bottle is being sensed.
+After sensing the bottle, the conveyer belt starts to move. After the bottle starts to 
+move it reaches the capping point.
+
+                                  There is a sensor fixed at the capping point,
+which senses the bottle and makes it to stop below the capping system. Then the 
+capping system moves downward and then slowly caps the bottle. After 
+capping the bottle the capping system moves upward. Now the conveyer belt takes 
+the capped bottle to the end point. After reaching the end point a beep is sound
+is given to indicate that the process is finished.  
+
+
+
+
+
+
+
+
+
+
+
+
+
