@@ -48,5 +48,10 @@ Out of these five languages, ladder diagram is the most widely used language and
 
  ![BOTTLE CAPPING MACHINE](https://www.thecarycompany.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/t/a/table-top-pneumatic-bottle-capping-machine.1542641308.jpg)
 
+**EXISTING BOTTLE CAPPING MACHINE**
 
 
+
+[WORKING MODEL OF BOTTLE CAPPING MACHINE]
+
+([https://www.youtube.com/watch?v=JAFXzMeU35I])
