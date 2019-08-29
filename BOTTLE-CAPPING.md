@@ -1,0 +1,33 @@
+# CASE STUDY
+ 1. Need Statement : **"Bottle Capping Machine"**
+ 2. Designers : **Varad N Barge, Adarsh Pol, Om Narayan S Katwe, Shakir Fayaz Mir**
+ 3. CLients : **Mr. Sanjeev M Kavale** 
+ 4. Users : **Customers**
+
+
+***
+| | Questions | Answer | Objective | Function | Constraint |
+|--|--|--|--|--|--|
+|1.|Should the machine be automatic or manual?|The Machine should be automatic|
+|2.|Machine should be fixed or portable?|The Machine should be portable|Tick|-|-|
+|3.|What should be the maximum weight of Machine?|Lesser the better|
+|4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|-|-|Tick|
+|5.|How many caps should be fixed per minute?|At least two caps per minute|-|-|Tick|
+|6.|What should be the size of the bottle used?|One litre Bisleri bottle|-|-|Tick|
+|7.|Machine should be Clean and Hygienic?| It must be clean and hygienic|
+|8.|Should the machine be user friendly?|Yes|
+|9.|What kind of other features is expected?|The machine must have sensors included to indicate customer|
+|10.|How much machine can cost?|Try to make it within Rs 4000|-|-|Tick|
+***
+***
+#### BASIC SURVEY AND CUSTOMER INTERACTION AND REQUIREMENTS
+***
+| | Observation and from Lit.Survey | Requirements |
+|--|--|--|
+|1.|Based on the weight of Machine|It should be easy to carry and transportable|
+|2.|Based on the durability|The machine should work fine for at least 8 to 10 attempts|
+|3.|Based on the cost|Machine should be built with minimum budget|
+|4.|Based on efficiency|The machine should cap two bottles per minute|
+|5.|Based on Material|Materials used to build, must be non toxic and light weight|
+***
+**1.1 Identify Client's Objectives**
