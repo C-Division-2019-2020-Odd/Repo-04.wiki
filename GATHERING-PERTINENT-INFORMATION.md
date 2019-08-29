@@ -54,7 +54,7 @@ Out of these five languages, ladder diagram is the most widely used language and
 
 [WORKING MODEL OF BOTTLE CAPPING MACHINE]
 
-([https://www.youtube.com/watch?v=JAFXzMeU35I])
+(https://www.youtube.com/watch?v=JAFXzMeU35I)
 
 **WORKING PRINCIPLE OF THE PROJECT**
 
