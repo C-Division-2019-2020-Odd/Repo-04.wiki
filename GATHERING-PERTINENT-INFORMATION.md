@@ -62,7 +62,7 @@ Firstly, the bottle is being kept on the conveyer belt and the bottle is being s
 After sensing the bottle, the conveyer belt starts to move. After the bottle starts to 
 move it reaches the capping point.
 
-                                  There is a sensor fixed at the capping point,
+There is a sensor fixed at the capping point,
 which senses the bottle and makes it to stop below the capping system. Then the 
 capping system moves downward and then slowly caps the bottle. After 
 capping the bottle the capping system moves upward. Now the conveyer belt takes 
