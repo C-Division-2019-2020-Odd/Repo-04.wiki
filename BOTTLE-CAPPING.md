@@ -31,3 +31,34 @@
 |5.|Based on Material|Materials used to build, must be non toxic and light weight|
 ***
 **1.1 Identify Client's Objectives**
+
+Step 1: Prepare a list of design objectives
+
+| Sl.No | Objectives |
+|--|--|
+|01||
+|02||
+|03||
+***
+**1.2 Prioritize the identified design objectives**
+
+Step 1: Pair-wise Comparison Chart (PCC)
+
+| Objectives | | | |Score|
+|--|--|--|--|--|
+||||||
+||||||
+||||||
+
+Step 2: Rank the Objectives in decreasing order of importance
+
+1]
+
+2]
+
+3]
+
+| *Problem definition version 1.1 :-* |
+|--|
+***
+
