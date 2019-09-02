@@ -87,4 +87,29 @@ is given to indicate that the process is finished.
 
 
 
+  
 
+                                                                            
+
+                                                                       
+**Many DIY projects for bottle capping machine are available in below webpages:**
+
+
+   1)www.wikipedia.org
+       
+   2)www.youtube.com
+    
+   3)forum.aurdino.cc
+   
+   4)howtomechatroinics.com
+
+
+
+**Components and subcomponents required for the project**
+
+
+
+
+
+
+ 
