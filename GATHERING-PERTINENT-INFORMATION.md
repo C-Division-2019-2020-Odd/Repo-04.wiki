@@ -112,10 +112,11 @@ is given to indicate that the process is finished.
 | | Components of parts used || Meschanism/working principle identified | Links |
 |--|--|--|--|--|
 || **Electronic**| **Mechanical** |||
-|1.|             |                |               |             |
-|2.|             |                |               |             |
-|3.|             |                |               |             |
-|4.|             |                |               |             |
-|5.|             |                |               |             |         
-
-  
+|1.|   Aurdino Mega          |    Guarding Clamps and hardware            |               |             |
+|2.|        Switches     |   Shafts and Sprockets             |               |             |
+|3.|        Indicators and Alarms     |    Belts            |               |             |
+|4.|         Power supplies    |       Chucks and inserts         |               |             |
+|5.|        Cord grips     |        Chut parts        |               |             |         
+|6.| Timers and counters | Clutches |
+|7.| Brackets | Gear box and motors |
+|8.| IR sensors | Pulleys | 
