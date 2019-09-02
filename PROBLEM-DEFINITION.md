@@ -64,7 +64,7 @@ Step 2: Rank the Objectives in decreasing order of importance
 4] User-friendly
 
 ***
-| *Problem definition version 1.1 :-* `Design a Semi-automatic bottle capping machine, able to do clean and hygienic capping process, easily portable and user-friendly in nature.`|
+| *Problem definition version 1.1 :-* `Design a Semi-automatic bottle capping machine, able to do accurate and hygienic capping process, easily portable and user-friendly in nature.`|
 |--|
 ***
 **1.3 Identify contraints**
@@ -83,7 +83,7 @@ Step 1: Prepare a list of design constaints
 |08|It must be made up of non-toxic material.|
 |09|Cost of the machine should be within Rs-4000.|
 ***
-| *Problem definition version 1.2 :-* `Design a Semi-automatic bottle capping machine, able to do clean and hygienic capping process, easily portable and user-friendly in nature. Machine must be less weighed and have volume 1.5 ft x 1.5 ft x 1.5 ft, it should be able to cap two bisleri bottles (each 1 litre) per minute and budget to build it should not cross Rs-4000.`|
+| *Problem definition version 1.2 :-* `Design a Semi-automatic bottle capping machine, able to do accurate and hygienic capping process, easily portable and user-friendly in nature. Machine must be less weighed and have volume 1.5 ft x 1.5 ft x 1.5 ft, it should be able to cap two bisleri bottles (each 1 litre) per minute and budget to build it should not cross Rs-4000.`|
 |--|
 ***
 **1.3 Establish Functions**
@@ -96,6 +96,6 @@ Step 1: Prepare a list of design functions
 |02|Capping is done clean and tightly to ensure safety.|
 |03|To indicate that process as been finished, an alarm is given.|
 ***
-| *Problem definition version 1.3 :-* `Design a Semi-automatic bottle capping machine, able to do clean and hygienic capping process, easily portable and user-friendly in nature. Machine must be less weighed and have volume 1.5 ft x 1.5 ft x 1.5 ft, it should be able to cap two bisleri bottles (each 1 litre) per minute and budget to build it should not cross Rs-4000. Material used is non-toxic and machine should be durable for 8 to 10 uses. Conveyer belt used should to take bottle to capping section, after capping process machine alerts customer.`|
+| *Problem definition version 1.3 :-* `Design a Semi-automatic bottle capping machine, able to do accurate and hygienic capping process, easily portable and user-friendly in nature. Machine must be less weighed and have volume 1.5 ft x 1.5 ft x 1.5 ft, it should be able to cap two bisleri bottles (each 1 litre) per minute and budget to build it should not cross Rs-4000. Material used is non-toxic, Machine should be efficient and durable for 8 to 10 uses. Conveyer belt used should to take bottle to capping section, after capping process machine alerts customer.`|
 |--|
 ***
