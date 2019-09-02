@@ -8,15 +8,15 @@
 ***
 | | Questions | Answer | Objective | Function | Constraint |
 |--|--|--|--|--|--|
-|1.|Should the machine be automatic or manual?|The Machine should be automatic|
+|1.|Should the machine be automatic or manual?|The Machine should be automatic|Tick|-|-|
 |2.|Machine should be fixed or portable?|The Machine should be portable|Tick|-|-|
-|3.|What should be the maximum weight of Machine?|Lesser the better|
+|3.|What should be the maximum weight of Machine?|Lesser the better|-|-|Tick|
 |4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|-|-|Tick|
 |5.|How many caps should be fixed per minute?|At least two caps per minute|-|-|Tick|
 |6.|What should be the size of the bottle used?|One litre Bisleri bottle|-|-|Tick|
-|7.|Machine should be Clean and Hygienic?| It must be clean and hygienic|
-|8.|Should the machine be user friendly?|Yes|
-|9.|What kind of other features is expected?|The machine must have sensors included to indicate customer|
+|7.|Machine should be Clean and Hygienic?| It must be clean and hygienic|Tick|-|-|
+|8.|Should the machine be user friendly?|Yes|Tick|-|-|
+|9.|What kind of other features is expected?|The machine must have sensors included to indicate customer|-|Tick|-|
 |10.|How much machine can cost?|Try to make it within Rs 4000|-|-|Tick|
 ***
 ***
@@ -39,13 +39,15 @@ Step 1: Prepare a list of design objectives
 |01||
 |02||
 |03||
+|04||
 ***
 **1.2 Prioritize the identified design objectives**
 
 Step 1: Pair-wise Comparison Chart (PCC)
 
-| Objectives | | | |Score|
-|--|--|--|--|--|
+| Objectives | | | | |Score|
+|--|--|--|--|--|--|
+||||||
 ||||||
 ||||||
 ||||||
@@ -58,7 +60,39 @@ Step 2: Rank the Objectives in decreasing order of importance
 
 3]
 
+4]
+
 | *Problem definition version 1.1 :-* |
 |--|
 ***
+**1.3 Identify contraints**
 
+Step 1: Prepare a list of design constaints
+
+| Sl.No | Constraints |
+|--|--|
+|01||
+|02||
+|03||
+|04||
+|05||
+|06||
+|07||
+|08||
+***
+| *Problem definition version 1.2 :-* |
+|--|
+***
+**1.3 Establish Functions**
+
+Step 1: Prepare a list of design functions
+
+| Sl.No | Functions |
+|--|--|
+|01||
+|02||
+|03||
+***
+| *Problem definition version 1.3 :-* |
+|--|
+***
