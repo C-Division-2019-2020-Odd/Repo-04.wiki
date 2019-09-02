@@ -46,22 +46,22 @@ Step 1: Prepare a list of design objectives
 
 Step 1: Pair-wise Comparison Chart (PCC)
 
-| Objectives | | | | |Score|
+| Objectives |Semi-automatic|Portable|Hygienic|User-friendly|Score|
 |--|--|--|--|--|--|
-||||||
-||||||
-||||||
-||||||
+|**Semi-automatic**|-|1|1|1|03|
+|**Portable**|0|-|0|1|01|
+|**Hygienic**|0|1|-|1|02|
+|**User-friendly**|0|0|0|-|00|
 
 Step 2: Rank the Objectives in decreasing order of importance
 
-1]
+1] Semi-automatic
 
-2]
+2] Hygienic
 
-3]
+3] Portable
 
-4]
+4] User-friendly
 
 | *Problem definition version 1.1 :-* |
 |--|
