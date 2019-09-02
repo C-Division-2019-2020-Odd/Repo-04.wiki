@@ -5,6 +5,7 @@
 The objective of our project is to design, develop and monitor “Automatic bottle filling system using PLC”. This work provides with a lot of benefits like low power consumption, low operational cost, less maintenance, accuracy and many more. This project is based on Industrial automation and is a vast application used in many industries like milk industries, chemical, food, mineral water and many industrial manufacturers. A prototype has been developed to illustrate the project. 
  
 Filling is the task that is carried out by a machine and this process is widely used in many industries. In this project, the filling of the bottle is controlled by using a controller known as PLC which is also the heart of the entire system. For the conveyor system, a dc motor has been selected for better performance and ease of operation. A sensor has been used to detect the position of the bottle. In our project we have used less number of system hence the overall cost has been reduced to an extent. Ladder logic has been used for the programming of the PLC, which is the most widely used and accepted language for the programming of the PLC. The PLC used in this system is a Siemens S7 – 1200 which makes the system more flexible and easy to operate
+***
 
 **HARDWARE DESCRIPTION**
 
@@ -15,7 +16,8 @@ In this project, Siemens PLC SIMATICS S7 1200 is used for controlling the inputs
  **HARDWARE DESCRIPTION**
 There are five important languages which are used for the programming of the PLC. The list of the methods are as follows:   Functional block diagram (FBD)   Structure text  Instruction list   Flow chart   Ladder diagram  
 Out of these five languages, ladder diagram is the most widely used language and is simple as compared to other languages. Ladder diagram has been used for the programming of this PLC.    
- 
+*** 
+
  **IMAGE OF BOTTLE CAPPING MACHINE**
 
 
@@ -47,7 +49,7 @@ Out of these five languages, ladder diagram is the most widely used language and
 
 
  ![BOTTLE CAPPING MACHINE](https://www.thecarycompany.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/t/a/table-top-pneumatic-bottle-capping-machine.1542641308.jpg)
-
+***
 **EXISTING BOTTLE CAPPING MACHINE**
 
 
@@ -55,7 +57,7 @@ Out of these five languages, ladder diagram is the most widely used language and
 [WORKING MODEL OF BOTTLE CAPPING MACHINE]
 
 (https://www.youtube.com/watch?v=JAFXzMeU35I)
-
+***
 **WORKING PRINCIPLE OF THE PROJECT**
 
 Firstly, the bottle is being kept on the conveyer belt and the bottle is being sensed.
@@ -75,7 +77,7 @@ is given to indicate that the process is finished.
 
 [WORKING PRINCIPLE]
 (https://www.youtube.com/watch?v=JdXzMI1PXcs)
-
+***
 
 
 
@@ -102,7 +104,7 @@ is given to indicate that the process is finished.
    3)forum.aurdino.cc
    
    4)howtomechatroinics.com
-
+***
 
 
 **Components and subcomponents required for the project**
