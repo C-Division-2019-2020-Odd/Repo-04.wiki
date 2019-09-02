@@ -109,9 +109,8 @@ is given to indicate that the process is finished.
 
 **Components and subcomponents required for the project**
 
+| | Components of parts used | Meschanism/working principle identified | Links |
+|--|--|--|--|
+|1.| Electronic- Mechanical |
 
-
-
-
-
- 
+  
