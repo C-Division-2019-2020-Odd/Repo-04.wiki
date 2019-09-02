@@ -8,7 +8,7 @@
 ***
 | | Questions | Answer | Objective | Function | Constraint |
 |--|--|--|--|--|--|
-|1.|Should the machine be automatic or manual?|The Machine should be automatic|Tick|-|-|
+|1.|Should the machine be automatic or manual?|The Machine should be semi-automatic|Tick|-|-|
 |2.|Machine should be fixed or portable?|The Machine should be portable|Tick|-|-|
 |3.|What should be the maximum weight of Machine?|Lesser the better|-|-|Tick|
 |4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|-|-|Tick|
@@ -16,8 +16,9 @@
 |6.|What should be the size of the bottle used?|One litre Bisleri bottle|-|-|Tick|
 |7.|Machine should be Clean and Hygienic?| It must be clean and hygienic|Tick|-|-|
 |8.|Should the machine be user friendly?|Yes|Tick|-|-|
-|9.|What kind of other features is expected?|The machine must have sensors included to indicate customer|-|Tick|-|
-|10.|How much machine can cost?|Try to make it within Rs 4000|-|-|Tick|
+|9.|Conveyer belt should take bottle to capping section?|Conveyer belt must stop bottle at capping section|-|Tick|-|
+|10.|What other features are expected?|It should have a indicator to signal process completion|-|Tick-|
+|11.|How much machine can cost?|Try to make it within Rs 4000|-|-|Tick|
 ***
 ***
 #### BASIC SURVEY AND CUSTOMER INTERACTION AND REQUIREMENTS
@@ -36,10 +37,10 @@ Step 1: Prepare a list of design objectives
 
 | Sl.No | Objectives |
 |--|--|
-|01||
-|02||
-|03||
-|04||
+|01|Machine should be Semi-automatic.|
+|02|Machine should be portable.|
+|03|Machine should be hygienic.|
+|04|Machine should be User-friendly.|
 ***
 **1.2 Prioritize the identified design objectives**
 
