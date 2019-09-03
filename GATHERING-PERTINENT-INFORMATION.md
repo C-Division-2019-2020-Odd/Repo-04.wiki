@@ -97,9 +97,9 @@ is given to indicate that the process is finished.
 **Many DIY projects for bottle capping machine are available in below webpages:**
 
 
-   1)www.wikipedia.org
+   1)www.apacks.com
        
-   2)www.youtube.com
+   2)www.likai-tech.com
     
    3)forum.aurdino.cc
    
@@ -112,11 +112,11 @@ is given to indicate that the process is finished.
 | | Components of parts used || Meschanism/working principle identified | Links |
 |--|--|--|--|--|
 || **Electronic**| **Mechanical** |||
-|1.|   Aurdino Mega          |    Guarding Clamps and hardware            |               |             |
-|2.|        Switches     |   Shafts and Sprockets             |               |             |
-|3.|        Indicators and Alarms     |    Belts            |               |             |
+|1.|   Aurdino Mega          |    Guarding Clamps and hardware            |   used for controlling            |             |
+|2.|        Switches     |   Shafts and Sprockets             |    to start and stop the machine           |             |
+|3.|        Indicators and Alarms     |    Belts            |    conveyer belt is used to take the bottle to capping section           |             |
 |4.|         Power supplies    |       Chucks and inserts         |               |             |
 |5.|        Cord grips     |        Chut parts        |               |             |         
-|6.| Timers and counters | Clutches |
-|7.| Brackets | Gear box and motors |
-|8.| IR sensors | Pulleys | 
+|6.| Timers and counters | Clutches |to set time to complete the capping process
+|7.| Brackets | Gear box and motors |to do the capping process
+|8.| IR sensors | Pulleys | to detect the bottle
