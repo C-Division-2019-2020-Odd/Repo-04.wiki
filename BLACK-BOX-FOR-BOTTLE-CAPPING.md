@@ -40,3 +40,26 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 |9.| Bottle withdrawal indicator|
 |10.| Indicate the presence of caps|
 
+
+
+
+
+
+
+**USER ACTION MACHINE BEHAVIOUR TABLE**
+
+
+| | USER ACTION| |MACHINE BEHAVIOUR|
+|--|--|--|--|
+|1.| Place the bottle on the conveyer belt| 2.|Senses the bottle|
+| | |3.| Check the cap availability|
+| | |4.| Start the conveyer belt|
+| | |5.| Senses the bottle at capping section|
+| | |6.| Stops the conveyer belt|
+| | |7.| Cap slides and gets placed on bottle mouth|
+| | |8.| At capping section DC motor starts capping bottle|
+| | |9.| DC motor goes back to the initial position|
+| | |10.| Bottle moves to the withdrawal section|
+| | |11.| Sensor senses bottle at withdrawal section|
+| | |12.| Beep sound indicates user to withdraw bottle|
+|13.|Customer collects the capped bottle|  
