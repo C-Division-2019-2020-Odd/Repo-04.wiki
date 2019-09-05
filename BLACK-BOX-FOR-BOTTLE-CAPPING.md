@@ -62,4 +62,7 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 | | |10.| Bottle moves to the withdrawal section|
 | | |11.| Sensor senses bottle at withdrawal section|
 | | |12.| Beep sound indicates user to withdraw bottle|
-|13.|Customer collects the capped bottle|  
+|13.|Customer collects the capped bottle| 
+
+
+ 
