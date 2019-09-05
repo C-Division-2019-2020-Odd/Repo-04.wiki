@@ -1,4 +1,4 @@
-**FUNCTIONAL DECOMPOSITION**
+# BLACK BOX
 
 1] Inputs for bottle capping machine:
 Input can be given to the machine in three forms i.e, ENERGY, MATERIALS, DATA.
@@ -20,3 +20,23 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 |1.| Capped bottles|
 |2.| Beep sound(To indicate process completion)|
 |3.| Led bulb(Signalling working of machine)|
+
+
+
+
+
+**FUNCTIONAL DECOMPOSITION**
+
+| SL no.| |
+|--|--|
+|1.| Provide electrical energy|
+|2.| Energy conversion|
+|3.| Store bottles|
+|4.| Store caps|
+|5.| Recieve program coding from Ardiuno|
+|6.| Sensor senses the presence of bottle|
+|7.| Conveyer belt takes the bottles ahead to the capping section|
+|8.| Bottle gets capped at the capping section|
+|9.| Bottle withdrawal indicator|
+|10.| Indicate the presence of caps|
+
