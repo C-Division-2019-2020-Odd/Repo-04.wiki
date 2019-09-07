@@ -62,5 +62,9 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 | | |12.| Beep sound indicates user to withdraw bottle|
 |13.|Customer collects the capped bottle| 
 
+# FOUR DIFFERENT CONCEPTS OF MAKING BOTTLE CAPPING MACHINE
+
+1.] Four head ropp capping machine
+
 
  
