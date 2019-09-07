@@ -23,8 +23,7 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 
 
 
-
-**FUNCTIONAL DECOMPOSITION**
+# FUNCTIONAL DECOMPOSITION
 
 | SL no.| |
 |--|--|
@@ -45,7 +44,7 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 
 
 
-**USER ACTION MACHINE BEHAVIOUR TABLE**
+# USER ACTION MACHINE BEHAVIOUR TABLE
 
 
 | | USER ACTION| |MACHINE BEHAVIOUR|
