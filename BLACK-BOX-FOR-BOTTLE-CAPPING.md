@@ -8,8 +8,7 @@ Input can be given to the machine in three forms i.e, ENERGY, MATERIALS, DATA.
 |1.| Electrical energy|
 |2.| Water filled bottles|
 |3.| Bottle caps|
-|4.| Arduino program commands|
-|5.| Storing bottle caps|
+|4.| Storing bottle caps|
 
 
 2] Outputs of bottle capping machine:
@@ -30,12 +29,12 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 | SL no.| |
 |--|--|
 |1.| Provide electrical energy|
-|2.| Energy conversion|
-|3.| Store bottles|
+|2.| 
+|3.| Collect bottles|
 |4.| Store caps|
-|5.| Recieve program coding from Ardiuno|
+|5.| 
 |6.| Sensor senses the presence of bottle|
-|7.| Conveyer belt takes the bottles ahead to the capping section|
+|7.| The bottles move ahead to the capping section|
 |8.| Bottle gets capped at the capping section|
 |9.| Bottle withdrawal indicator|
 |10.| Indicate the presence of caps|
