@@ -28,7 +28,7 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 
 | SL no.| |
 |--|--|
-|1.| Provide electrical energy|
+|1.| |
 |2.| 
 |3.| Collect bottles|
 |4.| Store caps|
@@ -50,11 +50,11 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 
 | | USER ACTION| |MACHINE BEHAVIOUR|
 |--|--|--|--|
-|1.| Place the bottle on the conveyer belt| 2.|Senses the bottle|
+|1.| Place the bottle on the machine| 2.|Senses the bottle|
 | | |3.| Check the cap availability|
-| | |4.| Start the conveyer belt|
+| | |4.| Start the machine|
 | | |5.| Senses the bottle at capping section|
-| | |6.| Stops the conveyer belt|
+| | |6.| |
 | | |7.| Cap slides and gets placed on bottle mouth|
 | | |8.| At capping section DC motor starts capping bottle|
 | | |9.| DC motor goes back to the initial position|
