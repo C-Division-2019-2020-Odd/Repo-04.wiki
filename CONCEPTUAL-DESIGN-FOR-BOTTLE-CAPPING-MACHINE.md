@@ -67,4 +67,22 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 1.] Four head ropp capping machine
 
 
+![bottle capping machine]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(https://images.app.goo.gl/WVpfe3FioGuJQVfE9)
+
+
  
