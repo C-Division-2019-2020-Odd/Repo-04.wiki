@@ -38,7 +38,7 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 |9.| Bottle withdrawal indicator|
 |10.| Indicate the presence of caps|
 
-
+***
 
 
 
@@ -61,6 +61,8 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 | | |11.| Sensor senses bottle at withdrawal section|
 | | |12.| Beep sound indicates user to withdraw bottle|
 |13.|Customer collects the capped bottle| 
+
+***
 
 # FOUR DIFFERENT CONCEPTS OF MAKING BOTTLE CAPPING MACHINE
 
