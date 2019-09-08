@@ -1,7 +1,7 @@
 # BLACK BOX
 
 1] Inputs for bottle capping machine:
-Input can be given to the machine in three forms i.e, ENERGY, MATERIALS, DATA.
+Input and Output for the bottle capping machine can be given and obtained in three forms i.e, ENERGY, MATERIALS, DATA.
 
 | SL no.| INPUTS| 
 |--|--|
