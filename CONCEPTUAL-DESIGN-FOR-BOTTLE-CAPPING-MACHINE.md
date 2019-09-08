@@ -1,7 +1,7 @@
 # BLACK BOX
 
 1] Inputs for bottle capping machine:
-Input and Output for the bottle capping machine can be given and obtained in three forms i.e, ENERGY, MATERIALS, DATA.
+Input can be given to the machine in three forms i.e, ENERGY, MATERIALS, DATA.
 
 | SL no.| INPUTS| 
 |--|--|
@@ -27,11 +27,11 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 
 | SL no.| |
 |--|--|
-|1.| |
-|2.| 
-|3.| Collect bottles|
+|1.| Start the machine|
+|2.| Collect water filled bottles|
+|3.| Place the filled bottles on the machine|
 |4.| Store caps|
-|5.| 
+|5.| Machine must be stable| 
 |6.| Sensor senses the presence of bottle|
 |7.| The bottles move ahead to the capping section|
 |8.| Bottle gets capped at the capping section|
@@ -53,8 +53,8 @@ Outputs from the machine can be obtained in three forms i.e, ENERGY, MATERIALS, 
 | | |3.| Check the cap availability|
 | | |4.| Start the machine|
 | | |5.| Senses the bottle at capping section|
-| | |6.| |
-| | |7.| Cap slides and gets placed on bottle mouth|
+| | |6.| The machine stops the bottle at capping section|
+| | |7.| Cap gets placed on bottle mouth|
 | | |8.| At capping section DC motor starts capping bottle|
 | | |9.| DC motor goes back to the initial position|
 | | |10.| Bottle moves to the withdrawal section|
