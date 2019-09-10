@@ -21,10 +21,11 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: ENER
 |10.| Indicate the presence of caps|
 
 ***
+# FUNCTIONAL TREE
 
 
 
-
+***
 
 # USER ACTION MACHINE BEHAVIOUR TABLE
 
@@ -43,6 +44,9 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: ENER
 | | |11.| Sensor senses bottle at withdrawal section|
 | | |12.| Beep sound indicates user to withdraw bottle|
 |13.|Customer collects the capped bottle| 
+
+***
+# GLASS BOX
 
 ***
 # MORPHOLOGICAL CHART
