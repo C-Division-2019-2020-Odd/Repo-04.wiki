@@ -7,7 +7,7 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: ENER
 
 # FUNCTIONAL DECOMPOSITION
 
-| SL no.| |
+| SL no.| Functions |
 |--|--|
 |1.| Start the machine|
 |2.| Collect water filled bottles|
