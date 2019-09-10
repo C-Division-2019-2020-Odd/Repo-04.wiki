@@ -2,10 +2,11 @@
 
 ***
 
-INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: 
+#### INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: 
+ 
 * ENERGY
 * DATA
-* MATERIALS
+* MATERIALS 
 
 ***
 # FUNCTIONAL DECOMPOSITION
@@ -50,16 +51,16 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF:
 ***
 # GLASS BOX
 
-[Glass Box for Bottle Capping Machine]
+### [Glass Box for Bottle Capping Machine]
 
-(https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation3.pptx)
+#### (https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation3.pptx)
 
 ***
 # MORPHOLOGICAL CHART
 
-[Morphological Chart for Bottle Capping Machine]
+### [Morphological Chart for Bottle Capping Machine]
 
-(https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation2.pptx)
+#### (https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation2.pptx)
 
 ***
 
@@ -67,23 +68,23 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF:
 
 ***
 
-**1.] Four head ropp capping machine.**
+### 1.] Four head ropp capping machine.
 ![Bottle capping machine](https://5.imimg.com/data5/BD/FE/MY-3987846/4-head-ropp-capping-machine-500x500.jpg)
 
 ***
 
-**2.] Automatic Single Head Plastic And Glass Bottle Capping Machine.**
+### 2.] Automatic Single Head Plastic And Glass Bottle Capping Machine.
 
 ![bottle capping machine](https://image.made-in-china.com/43f34j00kAItgjCnbEqT/Automatic-Single-Head-Plastic-Glass-Bottle-Sealing-Capping-Machine.webp)
 
 ***
 
-**3.] Linear Bottle Capping Machine.**
+### 3.] Linear Bottle Capping Machine.
 ![](https://4.imimg.com/data4/PR/VM/MY-2513672/linear-bottle-capping-machine-500x500.jpg)
 
 ***
 
-**4.] Semi Automatic Pneumatic Desk Type Bottle Capping Machine.**
+### 4.] Semi Automatic Pneumatic Desk Type Bottle Capping Machine.
 
 ![](https://sc01.alicdn.com/kf/HTB1M8uqSpXXXXazaXXXq6xXFXXXW/200655329/HTB1M8uqSpXXXXazaXXXq6xXFXXXW.jpg)
  
