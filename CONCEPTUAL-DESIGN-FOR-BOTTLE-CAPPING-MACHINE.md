@@ -8,6 +8,10 @@
 * DATA
 * MATERIALS 
 
+### [Black Box for Bottle Capping Machine]
+
+#### (https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation1.pptx)
+
 ***
 # FUNCTIONAL DECOMPOSITION
 
