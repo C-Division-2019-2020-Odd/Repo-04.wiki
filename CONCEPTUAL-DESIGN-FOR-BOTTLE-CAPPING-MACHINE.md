@@ -47,7 +47,9 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: ENER
 ***
 # MORPHOLOGICAL CHART
 
+[Morphological Chart for Bottle Capping Machine]
 
+(https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation2.pptx)
 
 ***
 
