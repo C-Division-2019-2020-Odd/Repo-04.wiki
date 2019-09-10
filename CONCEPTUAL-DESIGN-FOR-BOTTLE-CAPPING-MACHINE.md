@@ -70,6 +70,7 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: ENER
 ***
 
 **2.] Automatic single head plastic and glass bottle capping machine.**
+
 ![bottle capping machine](https://image.made-in-china.com/43f34j00kAItgjCnbEqT/Automatic-Single-Head-Plastic-Glass-Bottle-Sealing-Capping-Machine.webp)
 
 ***
@@ -80,6 +81,7 @@ INPUTS AND OUTPUTS TO THE MACHINE CAN BE GIVEN AND OBTAINED IN THE FORM OF: ENER
 ***
 
 **4.] Semi automatic pneumatic desk type bottle capping machine.**
+
 ![](https://sc01.alicdn.com/kf/HTB1M8uqSpXXXXazaXXXq6xXFXXXW/200655329/HTB1M8uqSpXXXXazaXXXq6xXFXXXW.jpg)
  
 ***
