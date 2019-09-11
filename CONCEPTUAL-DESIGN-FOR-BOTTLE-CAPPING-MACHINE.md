@@ -29,9 +29,7 @@
 ***
 # FUNCTIONAL TREE
 
-### [Functional Tree for Bottle Capping Machine]
-
-#### (https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation4.pptx)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/4.jpg)
 
 ***
 
@@ -55,9 +53,7 @@
 ***
 # GLASS BOX
 
-### [Glass Box for Bottle Capping Machine]
-
-#### (https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation3.pptx)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/3.jpg)
 
 ***
 # MORPHOLOGICAL CHART
