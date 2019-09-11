@@ -62,9 +62,7 @@
 ***
 # MORPHOLOGICAL CHART
 
-### [Morphological Chart for Bottle Capping Machine]
-
-#### (https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation2.pptx)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/2.jpg)
 
 ***
 
