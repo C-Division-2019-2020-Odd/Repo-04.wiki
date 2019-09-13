@@ -84,25 +84,3 @@
 # FOUR DIFFERENT CONCEPTS OF MAKING BOTTLE CAPPING MACHINE
 
 ***
-
-### 1.] Four head ropp capping machine.
-![Bottle capping machine](https://5.imimg.com/data5/BD/FE/MY-3987846/4-head-ropp-capping-machine-500x500.jpg)
-
-***
-
-### 2.] Automatic Single Head Plastic And Glass Bottle Capping Machine.
-
-![bottle capping machine](https://image.made-in-china.com/43f34j00kAItgjCnbEqT/Automatic-Single-Head-Plastic-Glass-Bottle-Sealing-Capping-Machine.webp)
-
-***
-
-### 3.] Linear Bottle Capping Machine.
-![](https://4.imimg.com/data4/PR/VM/MY-2513672/linear-bottle-capping-machine-500x500.jpg)
-
-***
-
-### 4.] Semi Automatic Pneumatic Desk Type Bottle Capping Machine.
-
-![](https://sc01.alicdn.com/kf/HTB1M8uqSpXXXXazaXXXq6xXFXXXW/200655329/HTB1M8uqSpXXXXazaXXXq6xXFXXXW.jpg)
- 
-***
