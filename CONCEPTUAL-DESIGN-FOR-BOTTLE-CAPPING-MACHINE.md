@@ -23,13 +23,14 @@
 |4.| Sense the bottle.|
 |5.| Stop the bottle.|
 |6.| Check cap availability.|
-|7.| Orient Caps in cap sorter.|
-|8.| Place cap on bottle mouth.|
-|9.| Cap the bottle.|
-|10.| Sense capped bottle.|
-|11.| Move bottle to withdrawal section.|
-|12.| Release the bottle.|
-|13.| Indicate process completion.|
+|7.| Store Caps.|
+|8.| Orient Caps in cap sorter.|
+|9.| Place cap on bottle mouth.|
+|10.| Cap the bottle.|
+|11.| Sense capped bottle.|
+|12.| Move bottle to withdrawal section.|
+|13.| Release the bottle.|
+|14.| Indicate process completion.|
 
 ***
 
