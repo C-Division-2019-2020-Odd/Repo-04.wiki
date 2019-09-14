@@ -8,7 +8,7 @@
 * DATA
 * MATERIALS 
 
-![](https://github.com/VARAD221200/EXPANDABLES/blob/master/1.0.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation1.jpg)
 
 ***
 
