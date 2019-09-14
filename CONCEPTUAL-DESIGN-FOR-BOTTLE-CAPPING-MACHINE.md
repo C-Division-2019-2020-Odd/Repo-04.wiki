@@ -36,7 +36,7 @@
 # FUNCTIONAL TREE
 ***
 
-![](https://github.com/VARAD221200/EXPANDABLES/blob/master/4.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Presentation4.jpg)
 
 ***
 
