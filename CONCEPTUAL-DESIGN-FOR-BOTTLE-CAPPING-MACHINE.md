@@ -17,22 +17,19 @@
 
 | SL.No.| Functions |
 |--|--|
-|1.| Start the machine.|
-|2.| Machine must be stable.| 
-|3.| Collect the water filled bottles.|
-|4.| Sensor detects the bottle.|
-|5.| Moving platform leads bottle to capping section.|
-|6.| Caps are stored in a cap sorter.|
-|7.| Sensor detects and stops bottle at capping section.|
-|8.| Check the cap availability.|
-|9.| Caps are placed on the bottle top.|
-|10.| Motor fix cap on the bottle.|
-|11.| The bottles move ahead from the capping section.|
-|12.| Sensor detects capped bottle.|
-|13.| Moving platform leads bottle to withdrawal section.|
-|14.| Bottle withdrawing indication is given.|
-|15.| Continue Same process using coded data.|
-|16.| Stop the machine.|
+|1.| Sense the bottle.|
+|2.| Hold the bottle.| 
+|3.| Move bottle to capping section.|
+|4.| Sense the bottle.|
+|5.| Stop the bottle.|
+|6.| Check cap availability.|
+|7.| Orient Caps in cap sorter.|
+|8.| Place cap on bottle mouth.|
+|9.| Cap the bottle.|
+|10.| Sense capped bottle.|
+|11.| Move bottle to withdrawal section.|
+|12.| Release the bottle.|
+|13.| Indicate process completion.|
 
 ***
 
@@ -77,7 +74,8 @@
 # MORPHOLOGICAL CHART
 ***
 
-![](https://github.com/VARAD221200/EXPANDABLES/blob/master/2.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Slide2.JPG)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Slide3.JPG)
 
 ***
 
