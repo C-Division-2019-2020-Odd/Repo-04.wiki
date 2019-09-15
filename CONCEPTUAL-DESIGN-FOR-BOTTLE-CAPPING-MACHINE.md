@@ -48,14 +48,14 @@
 | | USER ACTION| |MACHINE BEHAVIOUR|
 |--|--|--|--|
 | 1.| Place the bottle on the machine.| 2.|Sense the bottle.|
-| | | 3.| Check the cap availability.|
-| | | 4.| Bottle moves to capping section.|
+| | | 3.| Check cap availability.|
+| | | 4.| Moves bottle to capping section.|
 | | | 5.| Sense the bottle at capping section.|
 | | | 6.| Bottle stops at capping section.|
 | | | 7.| Orient caps in cap sorter.|
 | | | 8.| Cap gets placed on bottle mouth.|
 | | | 9.| Bottle gets capped.|
-| | | 10.| Bottle moves to withdrawal section.|
+| | | 10.| Moves bottle to withdrawal section.|
 | | | 11.| Sense bottle at withdrawal section.|
 | | | 12.| Indication of process completion.|
 | 13.| Customer collects the capped bottle.| 
