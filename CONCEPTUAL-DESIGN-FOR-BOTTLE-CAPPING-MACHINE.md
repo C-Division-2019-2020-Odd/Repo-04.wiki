@@ -51,9 +51,9 @@
 | | | 3.| Check cap availability.|
 | | | 4.| Moves bottle to capping section.|
 | | | 5.| Sense the bottle at capping section.|
-| | | 6.| Bottle stops at capping section.|
+| | | 6.| Stops bottle at capping section.|
 | | | 7.| Orient caps in cap sorter.|
-| | | 8.| Cap gets placed on bottle mouth.|
+| | | 8.| Places cap on bottle mouth.|
 | | | 9.| Bottle gets capped.|
 | | | 10.| Moves bottle to withdrawal section.|
 | | | 11.| Sense bottle at withdrawal section.|
