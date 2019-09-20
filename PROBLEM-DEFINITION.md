@@ -6,19 +6,19 @@
 
 
 ***
-| | Questions | Answer | Objective | Function | Constraint |
+| | Questions | Answer | Objective / Function / Constraint |
 |--|--|--|--|--|--|
-|1.|Should the machine be automatic or manual?|The Machine should be semi-automatic|Tick|-|-|
-|2.|Machine should be fixed or portable?|The Machine should be portable|Tick|-|-|
-|3.|What should be the maximum weight of Machine?|Lesser the better|-|-|Tick|
-|4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|-|-|Tick|
-|5.|How many caps should be fixed per minute?|At least two caps per minute|-|-|Tick|
-|6.|What should be the size of the bottle used?|One litre Bisleri bottle|-|-|Tick|
-|7.|Machine should be Clean and Hygienic?| It must be clean and hygienic|Tick|-|-|
-|8.|Should the machine be user friendly?|Yes|Tick|-|-|
-|9.|Conveyer belt should take bottle to capping section?|Conveyer belt must stop bottle at capping section|-|Tick|-|
-|10.|What other features are expected?|It should have a indicator to signal process completion|-|Tick-|
-|11.|How much machine can cost?|Try to make it within Rs 4000|-|-|Tick|
+|1.|Should the machine be automatic or manual?|The Machine should be semi-automatic|Objective|
+|2.|Machine should be fixed or portable?|The Machine should be portable|Objective|
+|3.|What should be the maximum weight of Machine?|Lesser the better|Constraint|
+|4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
+|5.|How many caps should be fixed per minute?|At least two caps per minute|Constraint|
+|6.|What should be the size of the bottle used?|One litre Bisleri bottle|Constraint|
+|7.|Machine should be Clean and Hygienic?| It must be clean and hygienic|Objective|
+|8.|Should the machine be user friendly?|Yes|Objective|
+|9.|Conveyer belt should take bottle to capping section?|Conveyer belt must stop bottle at capping section|Function|
+|10.|What other features are expected?|It should have a indicator to signal process completion|Function|
+|11.|How much machine can cost?|Try to make it within Rs 4000|Constraint|
 ***
 ***
 #### BASIC SURVEY AND CUSTOMER INTERACTION AND REQUIREMENTS
