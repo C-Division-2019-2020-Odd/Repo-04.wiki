@@ -1,9 +1,11 @@
 ***
 # CLUSTERING OF FUNCTIONAL TREE
 ***
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW1.jpg)
 ***
 # IDENTIFIED LIST OF SUBSYSTEMS
 ***
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW.jpg)
 ***
 # COMPONENT HIERARCHY
 ***
@@ -11,19 +13,18 @@
 # SYSTEM INTERACTION TABLE
 ***
 #### INPUT SYSTEM :
-| | UNIT| UNIT| UNIT| UNIT|
-|--|--|--|--|--|
-|Material|||||
-|Data|||||
-|Energy|||||
-|Spatial Arrangements|||||
+| |HANDLING UNIT|CAPPING UNIT|DISPENSING UNIT|
+|--|--|--|--|
+|Material|1|1|1|
+|Data|1|1|1|
+|Energy|1|1|1|
+|Spatial Arrangements|1|1|1|
 
 #### JUSTIFICATIONS :
 ||Justification|
 |--|--|
-|||
-|||
-|||
-|||
+|Handling Unit||
+|Capping Unit||
+|Dispensing Unit||
 
 ***
