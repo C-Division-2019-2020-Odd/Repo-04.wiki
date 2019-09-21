@@ -34,29 +34,37 @@
 | DESIGN IDEA No.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|--|
 | **Concept 1**||||
-|Ease of Use||||
-|||||
-|||||
-|||||
-|||||
+||Ease of Use|||
+||Safety|||
+||Semi - Automatic|||
+||Hygienic|||
+||Use of Standard Parts|||
+||Cost|||
+||Portability|||
 | **Concept 2**||||
-|Ease of Use||||
-|||||
-|||||
-|||||
-|||||
+||Ease of Use|||
+||Safety|||
+||Semi - Automatic|||
+||Hygienic|||
+||Use of Standard Parts|||
+||Cost|||
+||Portability|||
 | **Concept 3**||||
-|Ease of Use||||
-|||||
-|||||
-|||||
-|||||
+||Ease of Use|||
+||Safety|||
+||Semi - Automatic|||
+||Hygienic|||
+||Use of Standard Parts|||
+||Cost|||
+||Portability|||
 | **Concept 4**||||
-|Ease of Use||||
-|||||
-|||||
-|||||
-|||||
+||Ease of Use|||
+||Safety|||
+||Semi - Automatic|||
+||Hygienic|||
+||Use of Standard Parts|||
+||Cost|||
+||Portability|||
 
 ***
 # SELECTED  DESIGN
