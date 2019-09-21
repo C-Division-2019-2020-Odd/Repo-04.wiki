@@ -79,5 +79,16 @@
 ***
 
 # FOUR DIFFERENT CONCEPTS OF MAKING BOTTLE CAPPING MACHINE
-
+***
+## _**`DESIGN IDEA 1`**_
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/IMG_20190921_122114.jpg)
+***
+## _**`DESIGN IDEA 2`**_
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/IMG_20190921_122050.jpg)
+***
+## _**`DESIGN IDEA 3`**_
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/IMG_20190921_122027.jpg)
+***
+## _**`DESIGN IDEA 4`**_
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/IMG_20190921_121931.jpg)
 ***
