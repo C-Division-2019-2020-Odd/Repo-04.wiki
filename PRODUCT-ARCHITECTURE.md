@@ -11,49 +11,50 @@
 ***
 ![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW2.jpg)
 ***
-# SYSTEM INTERACTION TABLE
+# INTERACTION TABLE
 ***
-### INPUT SYSTEM :
-**HANDLING UNIT**
+### 1.**HANDLING UNIT**
 
 | |CAPPING UNIT|DISPENSING UNIT|
 |--|--|--|
-|Material|1|1|
-|Data|1|1|
-|Energy|1|1|
-|Spatial Arrangements|1|1|
+|Material|1|0|
+|Data|1|0|
+|Energy|0|0|
+|Spatial Arrangements|0|1|
 
 **Details :**
 
-1. 
-2. 
+1. Handling 
+2. Handling
+3. Handling
 
-**CAPPING UNIT**
+### 2.**CAPPING UNIT**
 
 | |HANDLING UNIT|DISPENSING UNIT|
 |--|--|--|
 |Material|1|1|
 |Data|1|1|
-|Energy|1|1|
-|Spatial Arrangements|1|1|
+|Energy|0|0|
+|Spatial Arrangements|0|0|
 
 **Details :**
 
-1.
-2.
+1. Capping
+2. Capping
 
-**DISPENSING UNIT**
+### 3.**DISPENSING UNIT**
 
 | |HANDLING UNIT|CAPPING UNIT|
 |--|--|--|
-|Material|1|1|
-|Data|1|1|
-|Energy|1|1|
-|Spatial Arrangements|1|1|
+|Material|0|1|
+|Data|0|1|
+|Energy|0|0|
+|Spatial Arrangements|1|0|
 
 **Details :**
 
-1.
-2.
+1. Dispensing
+2. Dispensing
+3. Dispensing
  
 ***
