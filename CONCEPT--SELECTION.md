@@ -28,27 +28,28 @@
 | DESIGN IDEA No.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|--|
 | **Concept 1**||||
-||User - Friendly|||
-||Semi - Automatic|||
-||Hygienic|||
-||Portability|||
+||User - Friendly|+||
+||Semi - Automatic|-||
+||Hygienic|++||
+||Portability|+||
 | **Concept 2**||||
-||User - Friendly|||
-||Semi - Automatic|||
-||Hygienic|||
-||Portability|||
+||User - Friendly|Datum||
+||Semi - Automatic|Datum||
+||Hygienic|Datum||
+||Portability|Datum||
 | **Concept 3**||||
-||User - Friendly|||
-||Semi - Automatic|||
-||Hygienic|||
-||Portability|||
+||User - Friendly|-||
+||Semi - Automatic|+||
+||Hygienic|-||
+||Portability|+||
 | **Concept 4**||||
-||User - Friendly|||
-||Semi - Automatic|||
-||Hygienic|||
-||Portability|||
+||User - Friendly|++||
+||Semi - Automatic|++||
+||Hygienic|+||
+||Portability|++||
 
 ***
 # SELECTED  DESIGN
 ***
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/IMG_20190921_121931.jpg)
 ***
