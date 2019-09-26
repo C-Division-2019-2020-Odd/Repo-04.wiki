@@ -14,13 +14,13 @@
 ***
 | OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 |--|--|--|--|--|
-|User - Friendly||Datum|||
-|Semi - Automatic||Datum|||
-|Hygienic||Datum|||
-|Portability||Datum|||
-| **+Score**||0|||
-| **- Score**||0|||
-| **Total**||0|||
+|User - Friendly|+|Datum|-|++|
+|Semi - Automatic|-|Datum|+|++|
+|Hygienic|++|Datum|-|+|
+|Portability|+|Datum|+|++|
+| **+Score**|22|0|16|52|
+| **- Score**|16|0|14|0|
+| **Total**|6|0|2|52|
 
 ***
 * ## JUSTIFICATIONS :
