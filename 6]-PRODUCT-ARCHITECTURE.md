@@ -20,7 +20,7 @@
 |Material|1|
 |Data|1|
 |Energy|0|
-|Spatial Arrangements|0|
+|Spatial Arrangements|1|
 
 **Details :**
 
@@ -32,24 +32,8 @@
 
 ***
 
-### 2] **CAPPING UNIT**
-
-| |HANDLING UNIT|
-|--|--|
-|Material|1|
-|Data|1|
-|Energy|0|
-|Spatial Arrangements|0|
-
-**Details :**
-
-**1. capping unit -->  handling unit (Material) :** Capping unit sends material (capped bottles) to the dispensing unit in order to withdraw bottles.
-
-**2. Capping unit --> Handling unit (Data) :** Dispensing unit sends data to capping unit in order to avoid traffic of bottles at withdrawal area.
 
 
-**3. Capping unit --> Handling  unit (Data) :** Capping unit sends data to dispensing unit in order to control swift and easy withdrawal of bottles after capping.
 
-***
 
 
