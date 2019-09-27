@@ -5,11 +5,11 @@
 ***
 # IDENTIFIED LIST OF SUBSYSTEMS
 ***
-![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW3.jpg)
 ***
 # COMPONENT HIERARCHY
 ***
-![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW2.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/NEW5.jpg)
 ***
 # INTERACTION TABLE
 ***
