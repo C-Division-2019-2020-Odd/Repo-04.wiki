@@ -1,35 +1,38 @@
 ***
-## FORMULA'S USED -
+# [A] 3D - MODELING
 ***
-### **Torque Calculation :**
-_`T = F * r = F * D / 2`_
-
-### **Vertical force Calculation :**
-_`F = W = m * g`_
-
-### **Horizontal force Calculation :**
-_`F = 𝜇 * W`_
-
-𝜇 - coefficient of friction
-
-### **Inclined force Calculation :**
-_`F = F(downward) + m * g * ( sin𝜃 + 𝜇 cos𝜃 )`_
-
-### **Load Torque Calculation :**
-_`T(load) = ( ( 𝜇𝐹𝐴 + 𝑚𝑔 ) * 𝐷 ) / 2`_
-
-### **Load Torque required by a wheel in (N-m) :**
-_`T(load) = ( m g D ) / 2`_
-
-### **Load Torque required by a wheel in (Kg-cm) :**
-_`T(load) = ( m D ) / 2`_
-
-### **Total Torque with FOS :**
-_`T(total) = T(load) * FOS`_
-
-In our case FOS = 1.5`
+### 1) SUBSYSTEM (i)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Assembly1.jpg)
 ***
-# MOTOR SIZING
+### 2) SUBSYSTEM (ii)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Assembly2.jpg)
+***
+### 3) SUBSYSTEM (iii)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Assembly3.jpg)
+***
+### 4) ASSEMBLY
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/FullAssembly.jpg)
+***
+# [B] CIRCUIT DIAGRAM
+***
+### 1) CIRCUITRY FOR SUBSYSTEM (i)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/sub2.png)
+***
+### 2) CIRCUITRY FOR SUBSYSTEM (ii) AND (iii)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/sub1.png)
+***
+### 3) CIRCUITRY FOR BOTTLE CAPPING SYSTEM (MODEL)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/assem.png)
+***
+# [C] FLOWCHART ( SIMULINK MODEL )
+***
+
+***
+# [D] BILL OF MATERIALS
+***
+![](![](https://github.com/VARAD221200/EXPANDABLES/blob/master/BILL%20%20OF%20%20MATERIALS.pdf))
+***
+# [E] MOTOR SIZING AND BATTERY SIZING
 ***
 **Number of motors used in our bottle capping machine are listed below :-**
 
@@ -67,6 +70,7 @@ In our case FOS = 1.5`
 So, 
 Load torque required by a wheel(kg-cm)= total mass (M) * Radius of cylindrical holder(r).
 
+In our case FOS = 1.5
 ***
 ## Motor 1 :
 
@@ -145,3 +149,6 @@ Approximate **Total torque** = Load torque * FOS = 0.25 kg-cm
 **Total mass** = 
 
 **Stall torque** = 1.8 kg-cm at 5 V ( 750 mA )
+***
+# [F] FILE ATTACHMENTS
+***
