@@ -26,11 +26,14 @@
 ***
 # [C] FLOWCHART ( SIMULINK MODEL )
 ***
-
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/Untitled%20Diagram.jpg)
 ***
 # [D] BILL OF MATERIALS
 ***
-![](![](https://github.com/VARAD221200/EXPANDABLES/blob/master/BILL%20%20OF%20%20MATERIALS.pdf))
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/BILL%20%20OF%20%20MATERIALS-page0001.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/BILL%20%20OF%20%20MATERIALS-page0002.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/BILL%20%20OF%20%20MATERIALS-page0003.jpg)
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/BILL%20%20OF%20%20MATERIALS-page0004.jpg)
 ***
 # [E] MOTOR SIZING AND BATTERY SIZING
 ***
