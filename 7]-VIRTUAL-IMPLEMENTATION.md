@@ -45,7 +45,7 @@
 |2)|1|Bottle capper|DC motor|
 |3)|1|Platform mover|DC motor|
 |4)|1|Bottle holder|DC motor|
-|5)|1|Cap placer|Stepper / Servo motor|
+|5)|1|Cap placer|Servo motor|
 
 ***
 **Selected motors with their RPM, voltage requirement, and current consumption is listed below :-**
@@ -73,7 +73,7 @@
 So, 
 Load torque required by a wheel(kg-cm)= total mass (M) * Radius of cylindrical holder(r).
 
-In our case FOS = 1.5
+In our case **Factor Of Safety ( FOS )** = 1.5
 ***
 ## Motor 1 :
 
@@ -117,7 +117,7 @@ In our case FOS = 1.5
 
 = mass of capper + mass of screw 
 
-= ( 0.0005 + 0.05 ) kg
+= ( 0.05 + 0.0005 ) kg
 
 = 0.0505 kg ~ 0.05 kg
 
@@ -133,23 +133,29 @@ In our case FOS = 1.5
 
 **Total mass**
 
-= mass of spur gear + mass of worm + mass of aluminium channel + mass of two shafts + mass of acrylic custom parts + mass of screw
+= mass of two spur gear + mass of worm + mass of aluminium channel + mass of two shafts + mass of acrylic custom parts + mass of two screw
 
-= (  +  +  +  +  +  ) kg
+= ( 0.05 + 0.025 + 1 + 0.001 + 0.05 + 0.001 ) kg
 
-=     kg ~    kg
+= 1.127 kg ~ 2 kg
 
-**Total force** = Total force * Friction (0.6) =    N
+**Total force** = Total mass * Friction (0.6) = 1.2 N
 
-**Load torque** = Total force * Radius of motor shaft =    kg-cm
+**Load torque** = Total force * Radius of motor shaft = 0.36 kg-cm
 
-Approximate **Total torque** = Load torque * FOS = 0.25 kg-cm
+**Total torque** = Load torque * FOS = 0.54 kg-cm ~ 0.6 kg-cm
 
 **RPM** = 60 at 12 V ( 300 mA )
 ***
 ## Motor 5 : 
 
-**Total mass** = 
+**Total mass** 
+
+= mass of slider + mass of screw
+
+= ( 0.05 + 0.0005 ) kg
+
+= 0.0505 kg
 
 **Stall torque** = 1.8 kg-cm at 5 V ( 750 mA )
 ***
