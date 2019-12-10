@@ -161,3 +161,5 @@ In our case **Factor Of Safety ( FOS )** = 1.5
 ***
 # [F] FILE ATTACHMENTS
 ***
+[ZIP FILE FOR MODEL PARTS](https://github.com/VARAD221200/EXPANDABLES/blob/master/Assembly1.zip)
+***
