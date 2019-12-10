@@ -9,36 +9,17 @@
 
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |--|--|--|--|--|
-|1.|||||
-|2.|||||
-|3.|||||
-|4.|||||
-|5.|||||
-|6.|||||
-|7.|||||
+|1.|Mechanical Arm|Acrylic Sheet|Laser Cutting|10 mins|
+|2.|Rotating Disk|Acrylic Sheet|Laser Cutting|10 mins|
+|3.|Aluminium L Channel|Aluminium metal|Cutting and Bending|2 Days|
+|4.|Shafts|Nylon rod|Cutting, Facing and Turning|1 hour|
+|5.|Base Sheet|Foam Sheet|Cutting and Filing|1 hour|
+|6.|Top Sheet|Acrylic Sheet|Laser Cutting|10 mins|
+|7.|Gears|Thermosetting Plastic|||
 |8.|||||
 |9.|||||
 |10.|||||
-|11.|||||
-|12.|||||
-|13.|||||
-|14.|||||
-|15.|||||
-|16.|||||
-|17.|||||
-|18.|||||
-|19.|||||
-|20.|||||
-|21.|||||
-|22.|||||
-|23.|||||
-|24.|||||
-|25.|||||
-|26.|||||
-|27.|||||
-|28.|||||
-|29.|||||
-|30.|||||
+
 ***
 ### C] Integration Aspect Details :-
 
@@ -82,36 +63,12 @@ EXPLANATION :-
 
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |--|--|--|--|--|
-|1.|||||
-|2.|||||
-|3.|||||
-|4.|||||
+|1.|Capping Platform|Acrylic Sheet|Laser Cutting|10 mins|
+|2.|Capping Chuck|Thermosetting Palstic|||
+|3.|Cap storage|Hollow pipe|Cutting|30 mins|
+|4.|Sliding Platform|Foam Sheet|Cutting and Filing|3 hours|
 |5.|||||
-|6.|||||
-|7.|||||
-|8.|||||
-|9.|||||
-|10.|||||
-|11.|||||
-|12.|||||
-|13.|||||
-|14.|||||
-|15.|||||
-|16.|||||
-|17.|||||
-|18.|||||
-|19.|||||
-|20.|||||
-|21.|||||
-|22.|||||
-|23.|||||
-|24.|||||
-|25.|||||
-|26.|||||
-|27.|||||
-|28.|||||
-|29.|||||
-|30.|||||
+
 ***
 ### C] Integration Aspect Details :- 
 
