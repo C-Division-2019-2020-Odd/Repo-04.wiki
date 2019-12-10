@@ -58,9 +58,7 @@ EXPLANATION :-
 
 **Spatial Interaction --> Handling unit holds bottle for proper placing of cap, which is controlled by capping unit.** 
 ***
-### D] Program :-
-***
-### E] Built Subsystem :-
+### D] Built Subsystem :-
 ***
 ![](https://github.com/VARAD221200/EXPANDABLES/blob/master/WhatsApp%20Image%202019-12-10%20at%209.48.48%20AM%20(1).jpeg)
 ***
@@ -133,107 +131,171 @@ EXPLANATION :-
 
 **Spatial Interaction --> Capping unit places cap on holded bottle and tightens the cap.** 
 ***
-### D] Program :- 
-***
-`#include <Servo.h>
+### D] Program :-
+
+#include <Servo.h>
+
 Servo myservo;
+
 int pos=0;
+
 void setup()
+
 {
+
   Serial.begin(9600);
+
   pinMode(13,OUTPUT);
+
   pinMode(12,OUTPUT);
+
   pinMode(11,OUTPUT);
+
   pinMode(10,OUTPUT);
+
   pinMode(9,OUTPUT);
+
   pinMode(8,OUTPUT);
+
   pinMode(7,OUTPUT);
+
   pinMode(6,OUTPUT);
+
   pinMode(2,INPUT);
+
   pinMode(1,OUTPUT);
+
   pinMode(0,OUTPUT);
+
   myservo.attach(5);
+
 }
 
 void loop()
+
 {
+
   while ( digitalRead(2) == 0 )
+
   { 
   
   digitalWrite(1,HIGH);
+
   digitalWrite(0,LOW); 
+
   delay(5000); 
    
   digitalWrite(13,HIGH);
+
   digitalWrite(12,LOW);
+
   delay(2700);
   
   digitalWrite(13,LOW);
+
   digitalWrite(12,LOW);
+
   delay(1000);
     
   digitalWrite(11,LOW);
+
   digitalWrite(10,HIGH);
+
   delay(2000);
   
   digitalWrite(11,LOW);
+
   digitalWrite(10,LOW);
+
   delay(1000);
   
   for ( pos = 0; pos <= 180; pos+=3 ) 
+
   {
+
     myservo.write(pos);
+
     delay(15);
+
   }
+
   delay(1000);
+
   for ( pos = 180; pos >= 0; pos-=3 ) 
+
   {
+
     myservo.write(pos);
+
     delay(15);
+
   }  
   
   digitalWrite(9,LOW);
+
   digitalWrite(8,HIGH);
+
   digitalWrite(7,LOW);
+
   digitalWrite(6,HIGH); 
+
   delay(22000);  
-  
+
   digitalWrite(9,LOW);
+
   digitalWrite(8,LOW);  
+
   digitalWrite(7,LOW);
+
   digitalWrite(6,LOW);
+
   delay(1000);
 
   digitalWrite(9,HIGH);
+
   digitalWrite(8,LOW); 
+
   delay(22000);
 
   digitalWrite(9,LOW);
+
   digitalWrite(8,LOW);
+
   delay(1000);
   
   digitalWrite(11,HIGH);
+
   digitalWrite(10,LOW);
+
   delay(2000);
 
   digitalWrite(11,LOW);
+
   digitalWrite(10,LOW);
+
   delay(500);
      
   digitalWrite(13,HIGH);
+
   digitalWrite(12,LOW);
+
   delay(2600);
 
   digitalWrite(13,LOW);
+
   digitalWrite(12,LOW);
+
   delay(500);
   
   digitalWrite(1,LOW);
+
   delay(5000);
 
   digitalWrite(0,HIGH);
+
   }
-}`
+
+} 
 ***
 ### E] Built Subsystem :-
 ***
@@ -252,6 +314,8 @@ void loop()
 ### B] Integration Test :-
 
 **Both the subsystems of bottle capping machine work finely after integration. None of the subsystem creates problem to other.**
+***
+![](https://github.com/VARAD221200/EXPANDABLES/blob/master/WhatsApp%20Image%202019-12-08%20at%209.51.54%20AM.jpeg)
 ***
 ### C] Performance Test :-
 
