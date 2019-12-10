@@ -1,0 +1,6 @@
+In our course project we selected the **" Bottle Capping "** as need statement and identified the problem. We searched and investigated online as well as locally to find a solution. We sorted the problem definition and constraints holding us. After gathering info we built the 3D - Model of the machine. We split the model into scrums and gathered materials and identified various fabrication processes needed. Also we built the required circuitry to run machine fluently using flowcharts and simulation tools. Finally, we built the **Bottle Capping Machine** capable of capping 2 water filled bottles per minute **hygenically**. 
+
+It is **User - Friendly** with semi - automatic programming. Our product is **easy to install** and can be **recycled.**
+It is made up of aluminium making it **light weight, easily portable, consumes less space** compared to heavy machines. Works fluently for hours. In the near future we would like to enhance the performance and productivity of the machine and introduce new features to it. Like - Sealing capped bottles, etc. We would also like go to public with future products.
+
+Thank You
