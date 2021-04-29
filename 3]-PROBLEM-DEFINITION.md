@@ -1,4 +1,4 @@
-# CASE STUDY
+# Design Team Information
  1. Need Statement : **"Bottle Capping Machine"**
  2. Designers : **Varad N Barge, Adarsh Pol, Om Narayan S Katwe, Shakir Fayaz Mir**
  3. CLients : **Mr. Sanjeev M Kavale** 
